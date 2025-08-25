@@ -1,0 +1,3 @@
+# Employee Handbook
+
+Employees are entitled to 25 days of annual leave plus public holidays.
